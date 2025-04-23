@@ -1,5 +1,6 @@
 
-![image](https://github.com/user-attachments/assets/406e241e-6322-427e-8353-2eb48b857716)
+![image](https://github.com/user-attachments/assets/1d6ce49e-d9e4-4766-9416-d322ac8098b9)
+
 
 ### 문제 요약
 
