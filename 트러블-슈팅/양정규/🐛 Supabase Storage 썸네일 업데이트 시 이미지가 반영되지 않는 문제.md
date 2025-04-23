@@ -1,5 +1,3 @@
-## 🐛 Supabase Storage 썸네일 업데이트 시 이미지가 반영되지 않는 문제
-
 ### 문제 요약
 
 Supabase Storage에서 사용자의 플레이리스트 썸네일 이미지를 업로드한 뒤, 해당 URL을 DB에 업데이트했지만  
