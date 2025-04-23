@@ -1,3 +1,6 @@
+
+![image](https://github.com/user-attachments/assets/406e241e-6322-427e-8353-2eb48b857716)
+
 ### 문제 요약
 
 FSD(Feature-Sliced Design) 구조를 도입하면서,  
