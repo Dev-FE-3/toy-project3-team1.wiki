@@ -232,7 +232,7 @@ FOUC : flash of unstyled content
 
 ---
 ## 참고
-- [본문 - FOUT 현상을 막아보자](https://velog.io/@j0n0m2/%ED%8F%B0%ED%8A%B8-CDN-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%ED%8F%B4%EB%B0%B1)
+- [본문 - FOUT 현상을 막아보자](https://velog.io/@j0n0m2/FOUT-%ED%98%84%EC%83%81-%EA%B0%9C%EC%84%A0)
 - [웹 폰트(Web Font) 최적화 하는 법](https://www.datoybi.com/Web-font-optimization/)
 - [WebFont 로드 및 렌더링 최적화 - Ilya Grigorik](https://web.dev/articles/optimize-webfont-loading?hl=ko)
 - [How to avoid layout shifts caused by web fonts - Simon Hearne](https://simonhearne.com/2021/layout-shifts-webfonts/)
