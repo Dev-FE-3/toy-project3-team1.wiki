@@ -8,5 +8,5 @@
 <h2>개발 일지</h2>
 <ul>
 <li><a href="https://github.com/Dev-FE-3/toy-project3-team1/wiki/DeferredComponent">DeferredComponent로 스켈레톤 UI 렌더 타이밍 조절하기</a></li>
-<li><a href="https://github.com/Dev-FE-3/toy-project3-team1/wiki/FOUT-%ED%98%84%EC%83%81%EC%9D%84-%EB%A7%89%EC%95%84%EB%B3%B4%EC%9E%90">FOUT 현상을 막아보자</a><li>
+<li><a href="https://github.com/Dev-FE-3/toy-project3-team1/wiki/FOUT-%ED%98%84%EC%83%81%EC%9D%84-%EB%A7%89%EC%95%84%EB%B3%B4%EC%9E%90">FOUT 현상을 막아보자</a></li>
 </ul>
