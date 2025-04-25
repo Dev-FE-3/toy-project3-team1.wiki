@@ -66,10 +66,14 @@ body {
 
 브라우저가 폰트를 적용하는 과정에서 방식에 따라 글자가 안보이다가 보이거나(**FOIT**), 폰트가 달라지며(**FOUT**) UX에 나쁜 영향을 줄 수 있음 발생할 수 있습니다.
 
->- **🤔 `rel="preload"`를 써서 로드를 앞당기면 안되나요?**
+<br>
+
+> **🤔 `rel="preload"`를 써서 로드를 앞당기면 안되나요?**
+
 기본적으로 브라우저는 렌더링 트리를 생성할 때까지 폰트 요청을 지연합니다.
 1~2개의 폰트를 `preload`하면 렌더링 트리 생성 전에 폰트를 다운로드 하여 FOIT/FOUT 현상을 줄이고 렌더링 속도를 개선할 수 있습니다.<br>
 모든 폰트를 `preload`하는 것은 성능에 부담을 줄 수도 있습니다. 따라서 주요 weight(400, 700)만 `preload`하는 것이 좋습니다. <br>
+
 💡 꼭 필요한 weight만 `preload` 합니다
 ```
 <link rel="preload" href="https://cdn.example.com/fonts/MyFont-400.woff2" as="font" type="font/woff2" crossorigin="anonymous">
@@ -214,7 +218,7 @@ FOUT를 경험하고 보니 폰트를 다양하게 사용하면 안되는 이유
 이번 프로젝트는 Netlify로 배포하고 있습니다. 그렇다보니 배포 설정 파일에서 폰트 파일 캐싱 설정을 따로 하지 않았더니 폰트 파일을 매번 요청하고 있었습니다. FOUT를 고려하고 CDN을 쓰는 이유를 알 것 같습니다. 😮‍💨
 
 >폰트 파일 캐싱 설정
-**Netlif.toml**
+**Netlify.toml**
 ```toml
 [[headers]]
   for = "/fonts/*"
@@ -226,8 +230,10 @@ FOUT를 경험하고 보니 폰트를 다양하게 사용하면 안되는 이유
 
 
 ## **용어 정리**
->FOUT : flash of unstyled text
+FOUT : flash of unstyled text
+
 FOIT : flash of invisible text
+
 FOUC : flash of unstyled content
 
 ---
