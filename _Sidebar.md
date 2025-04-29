@@ -11,3 +11,5 @@
 <li><a href="https://github.com/Dev-FE-3/toy-project3-team1/wiki/FOUT-%ED%98%84%EC%83%81%EC%9D%84-%EB%A7%89%EC%95%84%EB%B3%B4%EC%9E%90">FOUT 현상을 막아보자</a></li>
 <li><a href="https://github.com/Dev-FE-3/toy-project3-team1/wiki/%F0%9F%97%82-FSD-%EB%8F%84%EC%9E%85-%ED%9B%84-%EB%B3%B5%EC%9E%A1%ED%96%88%EB%8D%98-%EA%B5%AC%EC%A1%B0%EB%A5%BC-%EB%8B%A8%EC%88%9C%ED%99%94%ED%95%9C-%EC%82%AC%EB%A1%80">🗂 FSD 도입 후 복잡했던 구조를 단순화한 사례</a></li>
 </ul>
+<h2>페이지 별 소개</h2>
+<li><a href="https://github.com/Dev-FE-3/toy-project3-team1/wiki/PlaylistCollection-%ED%8E%98%EC%9D%B4%EC%A7%80">PlaylistCollection 페이지</a></li>
