@@ -1,6 +1,6 @@
 <h2>🔁 TEAM REPLAY</h2>
 <h2>트러블 슈팅</h2>
-<li><a href=""></a></li>
+<li><a href="https://github.com/Dev-FE-3/toy-project3-team1/wiki/%F0%9F%90%9B-Supabase-Storage-%EC%8D%B8%EB%84%A4%EC%9D%BC-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%8B%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80%EA%B0%80-%EB%B0%98%EC%98%81%EB%90%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C">Supabase Storage 썸네일 업데이트 시 이미지가 반영되지 않는 문제</a></li>
 <h2>디자인</h2>
 <ul>
 <li>🎨 <a href="https://www.figma.com/design/6hl7AlPosAqFepzHKMMEjz/%EB%A6%AC%ED%94%8C%EB%A0%88%EC%9D%B4-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=1-4&t=yucPYAgMsIaiHNpC-1">UI - Figma</a></li>
