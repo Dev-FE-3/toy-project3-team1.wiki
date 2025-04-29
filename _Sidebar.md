@@ -13,3 +13,6 @@
 </ul>
 <h2>페이지 별 소개</h2>
 <li><a href="https://github.com/Dev-FE-3/toy-project3-team1/wiki/PlaylistCollection-%ED%8E%98%EC%9D%B4%EC%A7%80">PlaylistCollection 페이지</a></li>
+<li><a href="https://github.com/Dev-FE-3/toy-project3-team1/wiki/PlaylistForm-%ED%8E%98%EC%9D%B4%EC%A7%80">PlaylistForm 페이지</a></li>
+<h2>컴포넌트 소개</h2>
+<li><a href="https://github.com/Dev-FE-3/toy-project3-team1/wiki/ToastMessage-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8">ToastMessage 컴포넌트</a></li>
